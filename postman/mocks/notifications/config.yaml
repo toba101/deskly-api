@@ -1,0 +1,10 @@
+version: 1
+id: fcdbdd04-0a65-4d4e-a0d2-57114e2f4cfd
+name: Notifications
+slug: notifications
+protocol: http
+port: 4500
+scenarios:
+  - name: default
+    path: ./default.js
+    default: true
