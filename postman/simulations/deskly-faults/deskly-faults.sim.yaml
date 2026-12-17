@@ -11,6 +11,18 @@ mocks:
   - name: Deskly API
     routeKey: deskly
     path: postman/mocks/deskly-api
+    scenarios:
+      - overrides:
+          conditions:
+            latency:
+              delay_ms: 1500
+            rate_limit:
+              requests_per_minute: 2
   - name: Notifications
     routeKey: notify
     path: postman/mocks/notifications
+    scenarios:
+      - overrides:
+          conditions:
+            error:
+              status_code: 503
